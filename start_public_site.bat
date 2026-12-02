@@ -1,6 +1,0 @@
-@echo off
-echo Starting AdaptivePrep AI Backend + Frontend Server on 0.0.0.0:8000...
-start "AdaptivePrep AI Server" /min cmd /k "cd /d C:\Users\HP\OneDrive\Documents\DAA\exam-scheduler-app\backend && C:\Users\HP\AppData\Local\Programs\Python\Python311\python.exe -m uvicorn app.main:app --host 0.0.0.0 --port 8000"
-timeout /t 4 /nobreak >nul
-echo Starting Cloudflare Quick Tunnel (Public HTTPS URL)...
-"C:\Program Files (x86)\cloudflared\cloudflared.exe" tunnel --url http://127.0.0.1:8000 --no-autoupdate
