@@ -16,9 +16,3 @@ services:
         fromDatabase:
           name: adaptiveprep-postgres
           property: connectionString
-
-databases:
-  - name: adaptiveprep-postgres
-    plan: free
-    databaseName: exam_scheduler
-    user: adaptiveprep
